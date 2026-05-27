@@ -1,0 +1,3 @@
+display_name: Programmatic SEO
+short_description: Build useful SEO page systems at scale with taxonomy, schemas, renderers, and progressive rollout.
+default_prompt: Use the Programmatic SEO skill. First decide if this is a valid pSEO pattern. If it is, build the taxonomy, schema, renderer, rollout, and QA plan before writing or generating pages. Do not create thin template-swap pages.
